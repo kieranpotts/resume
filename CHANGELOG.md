@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- New tagline: "AI-native freelance product engineer and solution architect."
+- Emphasise consultancy, contract, and freelance engagements. Remove "permanent" labels.
+- Emphasise AI-native development in the R&D project, and change its role title.
+- Add agentic workflows and agent skills to technology specialisations.
+
 ## [2.30.0] - 2026-11-24
 
 - Add a local build of the CV in Word (.docx) format using Pandoc.
@@ -9,8 +14,8 @@
 
 ## [2.29.0] - 2026-11-15
 
-- Build with TinyTeX (TeX Live 2022), installed by mise, instead of in the
-  `kieranpotts/latex` Docker image. The PDF is unchanged.
+- Build with TinyTeX (TeX Live 2022) instead of `kieranpotts/latex` Docker image.
+- Use mise to manage dependencies.
 - Refresh tagline and intro text.
 - Fix some project dates.
 
@@ -54,7 +59,7 @@
 - Add Web Components, Lit, React-wrappers to newswire project.
 - Add IaC (AWS, Terraform) to newswire project.
 - Add OpenTelemetry and CloudWatch to newswire project.
-- Add archiecture-as-code.
+- Add architecture-as-code.
 
 ## [2.19.0] - 2026-10-04
 
