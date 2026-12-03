@@ -1,5 +1,7 @@
 # Résumé
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 **Source content and build scripts for my curriculum vitae (CV)**, compiled
 into PDF and Word formats from LaTeX.**
 
