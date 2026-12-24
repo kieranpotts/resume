@@ -84,6 +84,6 @@ built automatically by CI.
 The following technical standards (TS) govern this project. Fetch and ingest
 the relevant standards as-and-when required for the task at hand.
 
-- [**TS-10: Releasing**](https://kieranpotts.com/standards/010)
-- [**TS-11: Versioning**](https://kieranpotts.com/standards/011)
-- [**TS-60: GitHub Actions**](https://kieranpotts.com/standards/060)
+- [**TS-10: Releasing**](https://kieranpotts.com/standards/010/AGENTS.md)
+- [**TS-11: Versioning**](https://kieranpotts.com/standards/011/AGENTS.md)
+- [**TS-60: GitHub Actions**](https://kieranpotts.com/standards/060/AGENTS.md)
