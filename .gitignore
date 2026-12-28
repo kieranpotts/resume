@@ -10,5 +10,8 @@
 # software stacks here: https://github.com/github/gitignore
 #
 
-dist
-RELEASE_NOTES.md
+# Built artifacts.
+dist/*
+
+# Temporary files.
+tmp/*
