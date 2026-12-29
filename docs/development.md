@@ -33,18 +33,18 @@ The output file is `./dist/kieran-potts-cv.docx`. It is built by
 [Pandoc](https://pandoc.org), which is pinned in `mise.toml`. There are three
 steps in the build.
 
-1. **`src/docx/macros.tex`** is inserted into the source, straight after
-   `\begin{document}`. It replaces the CV's custom commands with simpler
-   versions that Pandoc's LaTeX reader can parse. Without it, Pandoc drops
-   most of the text, because it does not understand microtype's `\textls`.
+1.  **`src/docx/macros.tex`** is inserted into the source, straight after
+    `\begin{document}`. It replaces the CV's custom commands with simpler
+    versions that Pandoc's LaTeX reader can parse. Without it, Pandoc drops
+    most of the text, because it does not understand microtype's `\textls`.
 
-2. **`src/docx/filter.lua`**, a Pandoc Lua filter, maps the document's
-   structure onto custom Word styles: the title block, the three skills columns
-   (as a borderless table), the engagement headings, the bullet lists, and the
-   two tables.
+2.  **`src/docx/filter.lua`**, a Pandoc Lua filter, maps the document's
+    structure onto custom Word styles: the title block, the three skills columns
+    (as a borderless table), the engagement headings, the bullet lists, and the
+    two tables.
 
-3. **`src/docx/reference.docx`** defines those styles, plus the A4 page and
-   its margins. Pandoc copies them into the output.
+3.  **`src/docx/reference.docx`** defines those styles, plus the A4 page and
+    its margins. Pandoc copies them into the output.
 
 The Word version follows the PDF's design closely, and fits on two pages, but
 it is not identical. It is set in Cambria rather than Source Serif Pro, since
