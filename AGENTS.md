@@ -47,17 +47,22 @@ built automatically by CI.
 ## Tools
 
 - **`make install`** — Install the LaTeX toolchain. Run it once on a new machine
-  or devcontainer, and again after `mise.toml` or the package list in `run/install`
-  changes.
+  or devcontainer, and again after `mise.toml` or the package list in
+  `run/install` changes.
 
-- **`make build`** — Compile `src/kieran-potts-cv.tex` to `dist/kieran-potts-cv.pdf`.
-  It stops at the first LaTeX error, rather than prompting, so it runs unattended.
+- **`make build`** — Compile `src/kieran-potts-cv.tex` to
+  `dist/kieran-potts-cv.pdf`. It stops at the first LaTeX error, rather than
+  prompting, so it runs unattended.
 
-- **`make build-docx`** — Convert the same source to `dist/kieran-potts-cv.docx`.
+- **`make build-docx`** — Convert the same source to
+  `dist/kieran-potts-cv.docx`.
 
-- **`make version`** — Tag a release point. Interactive. Moves the `CHANGELOG.md`
-  "Unreleased" entries under the new version, commits, and creates an annotated
-  tag, without pushing.
+- **`make version`** — Tag a release point. Interactive. Moves the
+  `CHANGELOG.md` "Unreleased" entries under the new version, commits, and
+  creates an annotated tag, without pushing.
+
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
 
 ## Rules
 
