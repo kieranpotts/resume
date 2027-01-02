@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [2.31.0] - 2027-01-02
+
 - New tagline: "AI-native freelance product engineer and solution architect."
 - Emphasise consultancy, contract, and freelance engagements.
 - Remove "permanent" labels.
