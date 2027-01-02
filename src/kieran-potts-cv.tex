@@ -337,6 +337,29 @@
   \begin{minipage}{\textwidth}
     \resumeHeading{Selected Projects}
 
+    %%  TODO: Pulse, Squarcle.
+    %%
+    %%  "Pulse" is a configurable supply-chain control tower. It has one core, many deployments.
+    %%  Core captures all the code: services, the front-end, tools, and the shared delivery pipeline
+    %%  configuration. A deployment is one client's configuration repo, written in YAML and SQL,
+    %%  with no application code — but it is pinned to a specific core version.
+    %%
+    %%  The deployment repos are maintained by forward-deployed engineers with a product/domain/analysis
+    %%  background. They use the Pulse Studio desktop and web app, and/or the Pulse CLI — with the
+    %%  help of AI agents built-in to Pulse itself — to produce a deployment's configuration.
+    %%
+    %%  How data flows. Client sources → Databricks medallion (bronze → silver → gold) → Gold
+    %%  published to Azure SQL. The semantic service computes every metric at request time.
+    %%
+    %%  Infrastructure. Azure Container Apps, Azure SQL, Databricks, Key Vault — behind
+    %%  App Gateway and APIM.
+    %%
+    %%  First customer = Army sUAS (drones) control tower. Running in Azure sandbox — heading to
+    %%  MOD Cloud (Azure).
+    %%
+    %%  Deployments: A deployment image is a core image with the deployment's built config layer
+    %%  on top.
+
     %%  The first section under the heading has no vertical space above it. Keep the `[0pt]` on the
     %%  same line as the command, otherwise Pandoc, which builds the Word version, misreads it.
     \resumeSubheading[0pt]
@@ -591,6 +614,7 @@
       \resumeItem{Launched a start-up B2B SaaS platform on \textbf{Laravel}, localised via \textbf{Phrase}.}
       \resumeItem{Redesigned onboarding with UX designers after beta testing, significantly lifting conversion.}
       \resumeItem{Roughly halved time-to-first-render by profiling with \textbf{Xdebug} and refactoring.}
+      %\resumeItem{Significant upswing in onboarding conversion rates.}
       \resumeItem{Kept requests responsive by offloading heavy processing to Laravel job queues.}
     \resumeListEnd
   \end{minipage}
@@ -606,6 +630,7 @@
       {2016--2017}
     \resumeListStart
       \resumeItem{Incrementally modularised the legacy system behind the UK's leading EV charge-point map.}
+      %\resumeItem{Laid the architectural foundations to support Zapmap's rapid upswing in users.}
       \resumeItem{Ran bare-metal \textbf{Linux} servers with \textbf{Nginx} load balancing and \textbf{Redis} caching. Planned a \textbf{GCP} migration.}
       \resumeItem{New HTTP API in \textbf{PHP}, decoupling the web client from the server.}
       \resumeItem{Oversaw a replacement \textbf{React} web UI and native \textbf{Android} and \textbf{iOS} app development.}

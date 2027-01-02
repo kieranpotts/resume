@@ -3,8 +3,8 @@
 ## [Unreleased]
 
 - New tagline: "AI-native freelance product engineer and solution architect."
-- Emphasise consultancy, contract, and freelance engagements. Remove "permanent"
-  labels.
+- Emphasise consultancy, contract, and freelance engagements.
+- Remove "permanent" labels.
 - Emphasise AI-native development in the R&D project, and change its role title.
 - Add agentic workflows and agent skills to technology specialisations.
 
@@ -15,8 +15,7 @@
 
 ## [2.29.0] - 2026-11-15
 
-- Build with TinyTeX (TeX Live 2022) instead of `kieranpotts/latex` Docker
-  image.
+- Build with TinyTeX, replacing `kieranpotts/latex` Docker image.
 - Use mise to manage dependencies.
 - Refresh tagline and intro text.
 - Fix some project dates.
@@ -32,8 +31,7 @@
 ## [2.26.0] - 2026-10-27
 
 - Return tagline to original phrasing and ordering.
-- Add long-form variant, with an executive summary and additional engagement
-  details.
+- Add long-form variant, with an executive summary and more project details.
 - Release both short-form and long-form PDFs.
 
 ## [2.25.0] - 2026-10-15
@@ -102,8 +100,7 @@
 
 ## [2.16.0] - 2026-09-24
 
-- Add semibold font to highlight key technologies and architectural styles in
-  experience.
+- Add semibold font to highlight key technologies in  experience.
 - Move newswire project to top.
 
 ## [2.15.0] - 2026-09-21
